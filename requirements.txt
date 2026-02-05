@@ -1,0 +1,40 @@
+# ML stuff
+pandas
+numpy
+scikit-learn
+lightgbm
+xgboost
+optuna
+
+# experiment tracking
+mlflow
+
+# API
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+mangum  # for AWS Lambda
+
+# utilities
+joblib
+requests
+python-dotenv
+
+# viz for notebooks
+matplotlib
+seaborn
+plotly
+
+# testing
+pytest
+
+# jupyter
+jupyter
+ipykernel
+
+# kaggle
+kaggle
+
+# AWS
+boto3

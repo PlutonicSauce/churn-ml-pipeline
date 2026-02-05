@@ -1,0 +1,49 @@
+# python stuff
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# virtual env
+venv/
+env/
+ENV/
+
+# jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# data files
+data/raw/*.csv
+data/processed/*.csv
+*.pkl
+*.joblib
+
+# model artifacts
+models/*.pkl
+mlruns/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# env files
+.env
+
+# logs
+*.log
+
+# AWS
+.aws/
