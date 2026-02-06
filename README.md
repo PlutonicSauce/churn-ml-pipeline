@@ -23,8 +23,6 @@ recall: 79% (catches most churners)
 precision: 84%
 inference: ~50ms
 
-not bad for a first ml project tbh
-
 ## running it
 
 ### quick start
@@ -69,7 +67,7 @@ month-to-month contracts are by far the biggest churn signal. like 4x higher chu
 
 ## notes
 
-dataset is from kaggle (telco customer churn). ~7000 rows, 20ish features.
+dataset is from kaggle (telco customer churn). around 7000 rows, 20ish features.
 
 main predictors i found:
 - contract type (month-to-month is risky)
